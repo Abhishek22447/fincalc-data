@@ -1,0 +1,209 @@
+{
+ "schemaVersion": 1,
+ "updated": "2026-12-06",
+ "countries": [
+  {
+   "id": "US",
+   "name": "United States",
+   "flag": "🇺🇸",
+   "cur": "USD",
+   "note": "2026 Federal (single) - enter taxable income",
+   "defaultIncome": 60000,
+   "brackets": [
+    [0, 12400, 0.1],
+    [12400, 50400, 0.12],
+    [50400, 105700, 0.22],
+    [105700, 201775, 0.24],
+    [201775, 256225, 0.32],
+    [256225, 640600, 0.35],
+    [640600, null, 0.37]
+   ]
+  },
+  {
+   "id": "GB",
+   "name": "United Kingdom",
+   "flag": "🇬🇧",
+   "cur": "GBP",
+   "note": "2026-27 England/Wales/NI (thresholds frozen)",
+   "defaultIncome": 50000,
+   "brackets": [
+    [0, 12570, 0.0],
+    [12570, 50270, 0.2],
+    [50270, 125140, 0.4],
+    [125140, null, 0.45]
+   ]
+  },
+  {
+   "id": "IN",
+   "name": "India (New)",
+   "flag": "🇮🇳",
+   "cur": "INR",
+   "note": "FY 2026-27 New Regime - enter taxable income",
+   "defaultIncome": 1500000,
+   "rebateLimit": 1200000,
+   "marginalRelief": true,
+   "cessPct": 4,
+   "brackets": [
+    [0, 400000, 0.0],
+    [400000, 800000, 0.05],
+    [800000, 1200000, 0.1],
+    [1200000, 1600000, 0.15],
+    [1600000, 2000000, 0.2],
+    [2000000, 2400000, 0.25],
+    [2400000, null, 0.3]
+   ]
+  },
+  {
+   "id": "CA",
+   "name": "Canada",
+   "flag": "🇨🇦",
+   "cur": "CAD",
+   "note": "2024 Federal only (2024 rates - verify locally)",
+   "defaultIncome": 80000,
+   "brackets": [
+    [0, 55867, 0.15],
+    [55867, 111733, 0.205],
+    [111733, 173205, 0.26],
+    [173205, 246752, 0.29],
+    [246752, null, 0.33]
+   ]
+  },
+  {
+   "id": "AU",
+   "name": "Australia",
+   "flag": "🇦🇺",
+   "cur": "AUD",
+   "note": "2024-25 Stage 3 Cuts (2024 rates - verify locally)",
+   "defaultIncome": 90000,
+   "brackets": [
+    [0, 18200, 0.0],
+    [18200, 45000, 0.16],
+    [45000, 135000, 0.3],
+    [135000, 190000, 0.37],
+    [190000, null, 0.45]
+   ]
+  },
+  {
+   "id": "IE",
+   "name": "Ireland",
+   "flag": "🇮🇪",
+   "cur": "EUR",
+   "note": "2024 Single Person (2024 rates - verify locally)",
+   "defaultIncome": 60000,
+   "brackets": [
+    [0, 42000, 0.2],
+    [42000, null, 0.4]
+   ]
+  },
+  {
+   "id": "NZ",
+   "name": "New Zealand",
+   "flag": "🇳🇿",
+   "cur": "NZD",
+   "note": "2024 Rates (2024 rates - verify locally)",
+   "defaultIncome": 80000,
+   "brackets": [
+    [0, 14000, 0.105],
+    [14000, 48000, 0.175],
+    [48000, 70000, 0.3],
+    [70000, 180000, 0.33],
+    [180000, null, 0.39]
+   ]
+  },
+  {
+   "id": "JP",
+   "name": "Japan",
+   "flag": "🇯🇵",
+   "cur": "JPY",
+   "note": "2024 National Tax (2024 rates - verify locally)",
+   "defaultIncome": 6000000,
+   "brackets": [
+    [0, 1950000, 0.05],
+    [1950000, 3300000, 0.1],
+    [3300000, 6950000, 0.2],
+    [6950000, 9000000, 0.23],
+    [9000000, 18000000, 0.33],
+    [18000000, 40000000, 0.4],
+    [40000000, null, 0.45]
+   ]
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
+   "flag": "🇩🇪",
+   "cur": "EUR",
+   "note": "2024 Single Filer (2024 rates - verify locally)",
+   "defaultIncome": 60000,
+   "brackets": [
+    [0, 11604, 0.0],
+    [11604, 17005, 0.14],
+    [17005, 66760, 0.24],
+    [66760, 277826, 0.42],
+    [277826, null, 0.45]
+   ]
+  },
+  {
+   "id": "FR",
+   "name": "France",
+   "flag": "🇫🇷",
+   "cur": "EUR",
+   "note": "2024 Individual (2024 rates - verify locally)",
+   "defaultIncome": 50000,
+   "brackets": [
+    [0, 11294, 0.0],
+    [11294, 28797, 0.11],
+    [28797, 82341, 0.3],
+    [82341, 177106, 0.41],
+    [177106, null, 0.45]
+   ]
+  },
+  {
+   "id": "AE",
+   "name": "UAE",
+   "flag": "🇦🇪",
+   "cur": "AED",
+   "note": "No personal income tax",
+   "defaultIncome": 100000,
+   "brackets": [
+    [0, null, 0.0]
+   ]
+  },
+  {
+   "id": "SG",
+   "name": "Singapore",
+   "flag": "🇸🇬",
+   "cur": "SGD",
+   "note": "YA 2024/2025 (2024 rates - verify locally)",
+   "defaultIncome": 100000,
+   "brackets": [
+    [0, 20000, 0.0],
+    [20000, 30000, 0.02],
+    [30000, 40000, 0.035],
+    [40000, 80000, 0.07],
+    [80000, 120000, 0.115],
+    [120000, 160000, 0.15],
+    [160000, 200000, 0.18],
+    [200000, 240000, 0.19],
+    [240000, 280000, 0.195],
+    [280000, 320000, 0.2],
+    [320000, 500000, 0.22],
+    [500000, 1000000, 0.23],
+    [1000000, null, 0.24]
+   ]
+  }
+ ],
+ "gst": [
+  {"label": "US 🇺🇸", "rate": 8.5},
+  {"label": "UK 🇬🇧", "rate": 20.0},
+  {"label": "IN 🇮🇳", "rate": 18.0},
+  {"label": "CA 🇨🇦", "rate": 5.0},
+  {"label": "AU 🇦🇺", "rate": 10.0},
+  {"label": "IE 🇮🇪", "rate": 23.0},
+  {"label": "NZ 🇳🇿", "rate": 15.0},
+  {"label": "JP 🇯🇵", "rate": 10.0},
+  {"label": "DE 🇩🇪", "rate": 19.0},
+  {"label": "FR 🇫🇷", "rate": 20.0},
+  {"label": "AE 🇦🇪", "rate": 5.0},
+  {"label": "SG 🇸🇬", "rate": 9.0}
+ ]
+}
